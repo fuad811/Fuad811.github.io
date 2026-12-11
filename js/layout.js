@@ -30,7 +30,7 @@
     header.className = "site-header";
     header.innerHTML = `
       <nav class="container nav" aria-label="Main">
-        <a class="brand" href="index.html">Fuad<span>.</span></a>
+        <a class="brand" href="index.html">Fuad Karimli<span>.</span></a>
         <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
         <ul class="nav-links">${links}</ul>
       </nav>`;
@@ -48,7 +48,7 @@
     footer.className = "site-footer";
     footer.innerHTML = `
       <div class="container footer-inner">
-        <p>&copy; ${new Date().getFullYear()} Fuad &middot; SITE 1101 Project 4</p>
+        <p>&copy; ${new Date().getFullYear()} Fuad Karimli &middot; SITE 1101 Project 4</p>
         <a class="icon-link" href="${REPO_URL}" target="_blank" rel="noopener" aria-label="GitHub repository of this website">
           ${githubIcon}<span>Source on GitHub</span>
         </a>
