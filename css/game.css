@@ -1,0 +1,153 @@
+/* Campus Walk (gamified About page) */
+.page-head { padding: 3rem 0 1rem; }
+.page-head p:not(.eyebrow) { color: var(--ink-soft); max-width: 42em; }
+kbd {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-bottom-width: 3px;
+  border-radius: 6px;
+  padding: 0 .4em;
+  font-size: .9em;
+}
+.game-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 1fr);
+  gap: 1.8rem;
+  align-items: start;
+  padding-bottom: 3rem;
+}
+.board-wrap {
+  background: var(--ink);
+  padding: 10px;
+  border-radius: var(--radius);
+}
+#board {
+  position: relative;
+  display: grid;
+  aspect-ratio: 13 / 9;
+  border-radius: 6px;
+  overflow: hidden;
+  user-select: none;
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(.9rem, 2.4vw, 1.6rem);
+  cursor: pointer;
+  position: relative;
+}
+.grass { background: #9fc48a; }
+.grass:nth-child(odd) { background: #a6ca90; }
+.path { background: #e2cfa4; }
+.tree { background: #7fae6c; cursor: default; }
+.water { background: #5fa8c4; cursor: default; }
+.stop { background: #f3e4c0; box-shadow: inset 0 0 0 3px var(--rust); z-index: 1; }
+.stop-icon { line-height: 1; }
+.stop-label {
+  position: absolute;
+  bottom: -.5em;
+  font-size: clamp(.45rem, 1vw, .65rem);
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--ink);
+  background: rgba(255, 255, 255, .9);
+  border-radius: 4px;
+  padding: 0 4px;
+  pointer-events: none;
+}
+.tile:not(.tree):not(.water):hover { filter: brightness(1.08); }
+
+.player {
+  position: absolute;
+  top: 0; left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .12s linear;
+  pointer-events: none;
+  z-index: 3;
+}
+.player::after {
+  content: "";
+  width: 58%;
+  height: 58%;
+  border-radius: 50%;
+  background: var(--rust);
+  border: 3px solid #fff;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, .3);
+}
+.player.bump::after { animation: bump .25s; }
+@keyframes bump { 30% { transform: scale(.8); background: #8b2f12; } }
+
+.pad {
+  display: grid;
+  grid-template-columns: repeat(3, 48px);
+  grid-template-rows: repeat(2, 48px);
+  gap: 6px;
+  justify-content: center;
+  margin-top: 1rem;
+}
+.pad button {
+  border: 0;
+  border-radius: 10px;
+  background: var(--paper-2);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.pad button:active { background: var(--line); }
+.pad .up { grid-column: 2; }
+.pad .left { grid-column: 1; grid-row: 2; }
+.pad .down { grid-column: 2; grid-row: 2; }
+.pad .right { grid-column: 3; grid-row: 2; }
+
+.side { display: flex; flex-direction: column; gap: 1.2rem; }
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.3rem 1.5rem;
+}
+#stop-panel { min-height: 220px; }
+#stop-panel h2 { margin-bottom: .3rem; }
+#stop-panel ul { padding-left: 1.2rem; margin: .5rem 0 0; }
+#stop-panel.pop { animation: pop .3s ease-out; }
+@keyframes pop { from { transform: translateY(8px); opacity: 0; } }
+
+.passport-head { display: flex; justify-content: space-between; align-items: baseline; }
+.passport-head h3 { margin: 0; }
+#stamp-count { font-weight: 700; color: var(--teal); }
+#passport {
+  list-style: none;
+  padding: 0;
+  margin: .8rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .5rem;
+}
+#passport li {
+  border: 2px dashed var(--line);
+  border-radius: 10px;
+  text-align: center;
+  font-size: .75rem;
+  padding: .4rem .2rem;
+  color: #a39a88;
+  filter: grayscale(1);
+  opacity: .6;
+}
+#passport li span { display: block; font-size: 1.3rem; }
+#passport li.got {
+  border: 2px solid var(--teal);
+  color: var(--teal);
+  filter: none;
+  opacity: 1;
+  cursor: pointer;
+  transform: rotate(-3deg);
+}
+#finale { background: var(--teal); color: var(--paper); border-color: var(--teal); }
+#finale h3 { margin-top: 0; }
+#finale a { color: #fff; }
+.text-btn { background: none; border: 0; color: var(--teal); text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
+
+@media (max-width: 860px) { .game-layout { grid-template-columns: 1fr; } }

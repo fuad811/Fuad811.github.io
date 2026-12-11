@@ -1,6 +1,6 @@
 /* Projects page */
 .page-head { padding: 3.5rem 0 1rem; }
-.page-head p { color: var(--ink-soft); max-width: 40em; font-size: 1.1rem; }
+.page-head p:not(.eyebrow) { color: var(--ink-soft); max-width: 40em; font-size: 1.1rem; }
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));

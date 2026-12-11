@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fuad | Campus Walk</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <section class="page-head">
+      <p class="eyebrow">About me, interactive</p>
+      <h1>Campus Walk</h1>
+      <p>Walk around my little campus and visit all six stops to fill your passport. Use <kbd>&uarr;</kbd><kbd>&darr;</kbd><kbd>&larr;</kbd><kbd>&rarr;</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, the buttons, or just click a spot on the map.</p>
+    </section>
+
+    <section class="game-layout">
+      <div>
+        <div class="board-wrap"><div id="board" aria-label="Campus map"></div></div>
+        <div class="pad" aria-label="Movement buttons">
+          <button class="up" data-dir="-1,0" aria-label="Up">&#9650;</button>
+          <button class="left" data-dir="0,-1" aria-label="Left">&#9664;</button>
+          <button class="down" data-dir="1,0" aria-label="Down">&#9660;</button>
+          <button class="right" data-dir="0,1" aria-label="Right">&#9654;</button>
+        </div>
+      </div>
+
+      <aside class="side">
+        <div id="stop-panel" class="card" aria-live="polite">
+          <p class="eyebrow">Welcome</p>
+          <h2>You're at the main square</h2>
+          <p>Each building is a part of my story. Head to any of them to start.</p>
+        </div>
+
+        <div class="card">
+          <div class="passport-head">
+            <h3>Passport</h3><span id="stamp-count">0 / 6</span>
+          </div>
+          <ul id="passport"></ul>
+        </div>
+
+        <div id="finale" class="card" hidden>
+          <h3>Passport full!</h3>
+          <p>You've seen the whole campus. Prefer the plain version? It's on the <a href="about.html">About page</a>, and my work is on <a href="projects.html">Projects</a>.</p>
+          <button id="reset" class="text-btn" style="color:#fff">Walk again</button>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/layout.js"></script>
+  <script src="js/game-data.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
