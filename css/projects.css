@@ -3,7 +3,7 @@
 .page-head p:not(.eyebrow) { color: var(--ink-soft); max-width: 40em; font-size: 1.1rem; }
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 1.6rem;
   padding-bottom: 3rem;
 }
@@ -43,3 +43,8 @@
 }
 .media:hover .play { background: var(--accent); }
 .project-body .watch { margin-top: 1rem; font-weight: 600; font-size: .95rem; }
+
+@media (max-width: 480px) {
+  .project-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .project-body { padding: 1.1rem; }
+}

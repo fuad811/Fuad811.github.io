@@ -37,3 +37,9 @@
   .hero { grid-template-columns: 1fr; padding-top: 2rem; }
   .portrait { order: -1; width: 220px; }
 }
+@media (max-width: 480px) {
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; }
+  .portrait { width: 180px; }
+  .quick-facts { grid-template-columns: 1fr; }
+}
