@@ -51,3 +51,27 @@
 }
 .about-grid h2 + .timeline + h2 { margin-top: 1rem; }
 @media (max-width: 720px) { .about-intro { grid-template-columns: 1fr; } .about-photo { max-width: 260px; } }
+/* Hobbies section */
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.hobby-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.4rem;
+}
+.hobby-card h3 { margin: .5rem 0 .25rem; }
+.hobby-card p { margin: 0; color: var(--ink-soft); }
+.hobby-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--paper-2);
+  font-size: 1.35rem;
+}
+@media (max-width: 720px) { .hobby-grid { grid-template-columns: 1fr; } }

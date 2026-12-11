@@ -5,11 +5,11 @@
  *
  * Map legend:
  *   T = tree (blocked)   W = pond (blocked)   # = path   . = grass
- *   S = start            A-F = stops (see STOPS below)
+ *   S = start            A-G = stops (see STOPS below)
  */
 const MAP = [
   "TTTTTTTTTTTTT",
-  "T.A...#...B.T",
+  "T.A.G.#...B.T",
   "T.....#.....T",
   "T##########.T",
   "T.....#..WW.T",
@@ -61,7 +61,6 @@ const STOPS = {
     items: [
       "Sabahın Alimləri 2025: 2nd place",
       "Swimming, republic championship: 3rd place",
-      "SAT 1500 · IELTS 7.5",
     ],
   },
   E: {
@@ -85,6 +84,16 @@ const STOPS = {
       "Rubik's cube in under 40 seconds",
       "Former swimmer",
       "Turning 18 on 18 December",
+    ],
+  },
+  G: {
+    icon: "🎓",
+    name: "Test Center",
+    stamp: "Test Scores",
+    text: "Strong results from my school journey.",
+    items: [
+      "SAT: 1500",
+      "IELTS: 7.5",
     ],
   },
 };

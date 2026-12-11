@@ -18,7 +18,7 @@ It's a static site made with plain HTML, CSS and JavaScript and hosted on GitHub
 
 A small top-down campus map. You walk a token around with the arrow keys / WASD,
 the on-screen buttons, or by clicking a tile (the route is found with a
-breadth-first search). Each of the six buildings opens a part of my resume and
+breadth-first search). Each of the seven buildings opens a part of my resume and
 stamps a "passport"; filling it unlocks a final card.
 
 All of the text and the map layout live in `js/game-data.js`, so the content can
