@@ -41,5 +41,5 @@
   padding-left: 4px;
   transition: background .2s;
 }
-.media:hover .play { background: var(--rust); }
+.media:hover .play { background: var(--accent); }
 .project-body .watch { margin-top: 1rem; font-weight: 600; font-size: .95rem; }

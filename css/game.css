@@ -43,7 +43,7 @@ kbd {
 .path { background: #e2cfa4; }
 .tree { background: #7fae6c; cursor: default; }
 .water { background: #5fa8c4; cursor: default; }
-.stop { background: #f3e4c0; box-shadow: inset 0 0 0 3px var(--rust); z-index: 1; }
+.stop { background: #f3e4c0; box-shadow: inset 0 0 0 3px var(--accent); z-index: 1; }
 .stop-icon { line-height: 1; }
 .stop-label {
   position: absolute;
@@ -74,7 +74,7 @@ kbd {
   width: 58%;
   height: 58%;
   border-radius: 50%;
-  background: var(--rust);
+  background: var(--accent);
   border: 3px solid #fff;
   box-shadow: 0 3px 0 rgba(0, 0, 0, .3);
 }
@@ -117,7 +117,7 @@ kbd {
 
 .passport-head { display: flex; justify-content: space-between; align-items: baseline; }
 .passport-head h3 { margin: 0; }
-#stamp-count { font-weight: 700; color: var(--teal); }
+#stamp-count { font-weight: 700; color: var(--accent); }
 #passport {
   list-style: none;
   padding: 0;
@@ -138,16 +138,16 @@ kbd {
 }
 #passport li span { display: block; font-size: 1.3rem; }
 #passport li.got {
-  border: 2px solid var(--teal);
-  color: var(--teal);
+  border: 2px solid var(--accent);
+  color: var(--accent);
   filter: none;
   opacity: 1;
   cursor: pointer;
   transform: rotate(-3deg);
 }
-#finale { background: var(--teal); color: var(--paper); border-color: var(--teal); }
+#finale { background: var(--accent); color: var(--ink); border-color: var(--accent); }
 #finale h3 { margin-top: 0; }
-#finale a { color: #fff; }
-.text-btn { background: none; border: 0; color: var(--teal); text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
+#finale a { color: var(--ink); }
+.text-btn { background: none; border: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
 
 @media (max-width: 860px) { .game-layout { grid-template-columns: 1fr; } }

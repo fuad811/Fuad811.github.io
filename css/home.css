@@ -16,7 +16,7 @@
 .portrait img {
   border-radius: 50% 50% 46% 54% / 55% 45% 55% 45%;
   border: 6px solid var(--paper);
-  box-shadow: 0 0 0 2px var(--teal), 14px 14px 0 var(--paper-2);
+  box-shadow: 0 0 0 2px var(--accent), 14px 14px 0 var(--paper-2);
   aspect-ratio: 1;
   object-fit: cover;
 }
