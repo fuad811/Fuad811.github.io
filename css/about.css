@@ -38,3 +38,15 @@
 .game-callout h2 { color: var(--paper); margin: 0 0 .3rem; }
 .game-callout p { margin: 0; color: #cfd6d4; }
 @media (max-width: 720px) { .about-grid { grid-template-columns: 1fr; } }
+.about-intro { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2.5rem; align-items: center; }
+.about-photo {
+  width: 100%;
+  max-width: 340px;
+  justify-self: center;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: 12px 12px 0 var(--paper-2), 0 0 0 2px var(--teal);
+}
+.about-grid h2 + .timeline + h2 { margin-top: 1rem; }
+@media (max-width: 720px) { .about-intro { grid-template-columns: 1fr; } .about-photo { max-width: 260px; } }

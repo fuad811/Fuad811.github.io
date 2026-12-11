@@ -19,7 +19,6 @@ const MAP = [
   "TTTTTTTTTTTTT",
 ];
 
-// [YOUR TEXT HERE] replace every [bracketed] item with your own details.
 const STOPS = {
   A: {
     icon: "📚",
@@ -27,21 +26,21 @@ const STOPS = {
     stamp: "Education",
     text: "Where the studying happens.",
     items: [
-      "[University name], [program], [year]",
-      "Courses I liked: SITE 1101, [another course]",
-      "[High school name], [graduation year]",
+      "ADA University, Computer Engineering, 1st year",
+      "Taking SITE 1101: Principles of Information Systems",
+      "Finished school with a gold medal",
     ],
   },
   B: {
     icon: "💻",
     name: "Computer Lab",
     stamp: "Code",
-    text: "Things I can actually build with.",
+    text: "Things I can build with.",
     items: [
-      "HTML & CSS: built this site from scratch",
+      "HTML & CSS: this website",
       "JavaScript: the map you're walking on",
       "Git & GitHub: every change is a commit",
-      "[Another skill]",
+      "Logic gates: built NOT, OR and XOR (Project 1)",
     ],
   },
   C: {
@@ -50,30 +49,42 @@ const STOPS = {
     stamp: "Robots",
     text: "Project 3 lived here.",
     items: [
-      "[What the robot had to do]",
-      "[Your role on the team]",
-      "[One thing that went wrong and how you fixed it]",
+      "We wrote code for a robot to move along a black line",
+      "Also here: Hour of Code, where I taught children how to build algorithms",
     ],
   },
   D: {
-    icon: "🌍",
-    name: "Language Pier",
-    stamp: "Languages",
-    text: "Languages I speak (the human kind).",
-    items: ["[Language] – native", "[Language] – fluent", "[Language] – learning"],
+    icon: "🏆",
+    name: "Trophy Pier",
+    stamp: "Awards",
+    text: "Results I'm proud of.",
+    items: [
+      "Sabahın Alimləri 2025: 2nd place",
+      "Swimming, republic championship: 3rd place",
+      "SAT 1500 · IELTS 7.5",
+    ],
   },
   E: {
     icon: "🏅",
     name: "Club House",
-    stamp: "Activities",
-    text: "Stuff I do outside of class.",
-    items: ["[Club / team / volunteering]", "[Competition or event]", "[Job or internship, if any]"],
+    stamp: "Clubs",
+    text: "Where my evenings go.",
+    items: [
+      "Speak for Youth club: Vice-president",
+      "Mental Health club: Speaker",
+      "Chess club: Event organizer",
+    ],
   },
   F: {
     icon: "☕",
     name: "Corner Café",
     stamp: "Me",
     text: "The off-duty version.",
-    items: ["[Hobby]", "[Another hobby]", "[A fun fact about you]"],
+    items: [
+      "Guitarist for more than 4 years",
+      "Rubik's cube in under 40 seconds",
+      "Former swimmer",
+      "Turning 18 on 18 December",
+    ],
   },
 };
