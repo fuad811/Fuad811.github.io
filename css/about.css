@@ -43,6 +43,7 @@
   width: 100%;
   max-width: 340px;
   justify-self: center;
+  height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: var(--radius);

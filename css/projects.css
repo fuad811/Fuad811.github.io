@@ -24,3 +24,22 @@
 .project-body p { margin: 0 0 1rem; color: var(--ink-soft); flex: 1; }
 .project-body .tags { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; margin: 0; }
 .project-body .tags li { font-size: .8rem; background: var(--paper); border-radius: 999px; padding: .2rem .7rem; }
+.media { position: relative; display: block; overflow: hidden; border-bottom: 1px solid var(--line); }
+.media img { border-bottom: 0; transition: transform .3s; }
+.media:hover img { transform: scale(1.04); }
+.play {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: rgba(29, 43, 46, .8);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 1.3rem;
+  padding-left: 4px;
+  transition: background .2s;
+}
+.media:hover .play { background: var(--rust); }
+.project-body .watch { margin-top: 1rem; font-weight: 600; font-size: .95rem; }
