@@ -1,0 +1,39 @@
+/* Home page */
+.hero {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 4rem 0 3rem;
+}
+.hero p.lead { font-size: 1.2rem; color: var(--ink-soft); max-width: 36em; }
+.hero-actions { display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.5rem; }
+.portrait {
+  position: relative;
+  justify-self: center;
+  width: min(340px, 100%);
+}
+.portrait img {
+  border-radius: 50% 50% 46% 54% / 55% 45% 55% 45%;
+  border: 6px solid var(--paper);
+  box-shadow: 0 0 0 2px var(--teal), 14px 14px 0 var(--paper-2);
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.quick-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.fact {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.4rem;
+}
+.fact strong { display: block; font-family: var(--serif); font-size: 1.15rem; margin-bottom: .2rem; }
+.fact span { color: var(--ink-soft); font-size: .95rem; }
+@media (max-width: 720px) {
+  .hero { grid-template-columns: 1fr; padding-top: 2rem; }
+  .portrait { order: -1; width: 220px; }
+}
