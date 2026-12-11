@@ -1,0 +1,26 @@
+/* Projects page */
+.page-head { padding: 3.5rem 0 1rem; }
+.page-head p { color: var(--ink-soft); max-width: 40em; font-size: 1.1rem; }
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.6rem;
+  padding-bottom: 3rem;
+}
+.project-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .2s, box-shadow .2s;
+}
+.project-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(29, 43, 46, .1); }
+.project-card img { aspect-ratio: 8 / 5; object-fit: cover; width: 100%; border-bottom: 1px solid var(--line); }
+.project-body { padding: 1.3rem 1.4rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+.project-body .num { font-size: .8rem; font-weight: 700; letter-spacing: .1em; color: var(--rust); text-transform: uppercase; }
+.project-body h2 { font-size: 1.35rem; margin: .2rem 0 .5rem; }
+.project-body p { margin: 0 0 1rem; color: var(--ink-soft); flex: 1; }
+.project-body .tags { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; margin: 0; }
+.project-body .tags li { font-size: .8rem; background: var(--paper); border-radius: 999px; padding: .2rem .7rem; }
